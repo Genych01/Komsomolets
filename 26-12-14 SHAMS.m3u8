@@ -1,0 +1,27 @@
+
+
+#EXTM3U
+#EXTINF:-1 ,Первый канал HD
+https://1.1usd.tv/ch001/mono.m3u8?token=1usdtv_280368.v2_4P9RaqZvoB4eTumxuwipHHCouNEoblM3hGevERzTv1tYQduz6Zm5w78fyRZahZLE6kteAyQmlCslBGGT
+#EXTINF:-1 ,Первый канал HD Double
+https://1.1usd.tv/ch1089/mono.m3u8?token=1usdtv_280368.v2_1V4FqpmhXJyjTACQtXH3b6VmU43i9_bty9JaHG3xqPfqXnbrrBq4f6gCQFTJU0bfAmr4kjEeobSEHOvxTURh
+#EXTINF:-1 ,Первый канал
+https://1.1usd.tv/ch1643/mono.m3u8?token=1usdtv_280368.v2_4dfL22Ev7FbtcWOy6_rldSDmCn4szWmwocGtZZ9MQIX1PNrVWj0M9x3AWBAOOz5Add2PInymVLpNnRuhUmJd
+#EXTINF:-1 ,Первый канал
+http://tv.shbro.org/stream/35AA07ACC53A/71indexm3u8.m3u8
+#EXTINF:-1 ,Первый канал
+http://tv.shbro.org/stream/35AA07ACC53A/1010indexm3u8.m3u8
+#EXTINF:-1 ,Россия HD
+https://1.1usd.tv/ch002/mono.m3u8?token=1usdtv_280368.v2_bLDo68JtUxaoBDymRc_YhvboN-8QDFVtOoa0j5DCsU1gd8_RaOCSVZzGIAJo78pVsDJVYS2GeHX4lvzh
+#EXTINF:-1 ,Россия HD Double
+https://1.1usd.tv/ch853/mono.m3u8?token=1usdtv_280368.v2_MqfO0Rvf963AK-6ySnlpiG-_MhNMWffXh19SvwVlnLgb2pQdHedrehfZdo7rMZP8AsR-YlzJzbSEMMeNgvI
+#EXTINF:-1 ,Матч ТВ FHD
+https://1.1usd.tv/ch057/mono.m3u8?token=1usdtv_280368.v2_M33dW_eDKtlxa4a7ihEQq77gSQbhxhImPV1Jo_fqnbfUnMkX-efctLErKDZfrWIye5fp1IWloh93xRgmOA
+#EXTINF:-1 ,Матч ТВ SD
+http://1.1usd.tv/ch2126/mono.m3u8?token=1usdtv_280368.v2_64uww72w1YX-J0reUBtD4n90VJeDRNaVJupsx8OlUwbCaco_x5brEONLWg83hDrJ3oUgM9fAqdBe3QNFW1gE
+#EXTINF:-1 ,Матч Премьер FHD
+http://1.1usd.tv/ch135/mono.m3u8?token=1usdtv_280368.v2_Dulf0VuoRicjoPMsqNRlFzTq6nIdZNzJgH8z9BdhItEoi2uWWsi8Gnct11wKdK2DZCSP9mbkAkCQKSjlEg8
+#EXTINF:-1 ,Матч Премьер SD
+http://1.1usd.tv/ch2005/mono.m3u8?token=1usdtv_280368.v2_14bLptyj9Sj0csQaP0gMeXUFtzbdy0B8SUlaxqiqXwA35ptcrJt6uFORonL0k8WPaC23spN6Qid3fF_HU4RG
+#EXTINF:-1 ,UPL
+http://tv.shbro.org/stream/35AA07ACC53A/1446indexm3u8.m3u8
