@@ -1,0 +1,482 @@
+#EXTM3U
+#EXTINF:0 tvg-rec="7",Первый канал FHD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2402/index.m3u8
+#EXTINF:0 tvg-rec="0",ОТР HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/20018/index.m3u8
+#EXTINF:0 tvg-rec="7",Первый канал HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/204/index.m3u8
+#EXTINF:0 tvg-rec="7",Первый канал
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/127/index.m3u8
+#EXTINF:0 tvg-rec="7",Россия 1 HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/205/index.m3u8
+#EXTINF:0 tvg-rec="7",Россия 1
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/504/index.m3u8
+#EXTINF:0 tvg-rec="7",НТВ HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/213/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ Хит HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/16062/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ Мир
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/14035/index.m3u8
+#EXTINF:0 tvg-rec="7",НТВ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/501/index.m3u8
+#EXTINF:0 tvg-rec="7",ТВЦ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/520/index.m3u8
+#EXTINF:0 tvg-rec="0",Мир HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15119/index.m3u8
+#EXTINF:0 tvg-rec="3",ТНТ FHD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2417/index.m3u8
+#EXTINF:0 tvg-rec="7",ТНТ HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/237/index.m3u8
+#EXTINF:0 tvg-rec="7",ТНТ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/502/index.m3u8
+#EXTINF:0 tvg-rec="0",ТНТ +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6035/index.m3u8
+#EXTINF:0 tvg-rec="0",ТНТ +7
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6049/index.m3u8
+#EXTINF:0 tvg-rec="7",СТС
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/506/index.m3u8
+#EXTINF:0 tvg-rec="0",СТС +2
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6015/index.m3u8
+#EXTINF:0 tvg-rec="0",СТС +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6029/index.m3u8
+#EXTINF:0 tvg-rec="0",СТС +7
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6043/index.m3u8
+#EXTINF:0 tvg-rec="7",РЕН ТВ HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2024/index.m3u8
+#EXTINF:0 tvg-rec="7",РЕН ТВ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/128/index.m3u8
+#EXTINF:0 tvg-rec="3",РЕН ТВ +2
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/747/index.m3u8
+#EXTINF:0 tvg-rec="0",РЕН ТВ +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6028/index.m3u8
+#EXTINF:0 tvg-rec="0",РЕН ТВ +7
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6042/index.m3u8
+#EXTINF:0 tvg-rec="7",Мир
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/113/index.m3u8
+#EXTINF:0 tvg-rec="0",Мир +2
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6019/index.m3u8
+#EXTINF:0 tvg-rec="0",Мир +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6034/index.m3u8
+#EXTINF:0 tvg-rec="0",Мир +7
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6048/index.m3u8
+#EXTINF:0 tvg-rec="7",ОТР
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/705/index.m3u8
+#EXTINF:0 tvg-rec="0",ОТР +2
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6014/index.m3u8
+#EXTINF:0 tvg-rec="0",ОТР +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6026/index.m3u8
+#EXTINF:0 tvg-rec="0",Звезда Плюс HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/19230/index.m3u8
+#EXTINF:0 tvg-rec="7",Звезда
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/544/index.m3u8
+#EXTINF:0 tvg-rec="3",Звезда +2
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/739/index.m3u8
+#EXTINF:0 tvg-rec="0",Звезда +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6033/index.m3u8
+#EXTINF:0 tvg-rec="0",Звезда +7
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6047/index.m3u8
+#EXTINF:0 tvg-rec="7",СТС Love
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/103/index.m3u8
+#EXTINF:0 tvg-rec="7",Че!
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/513/index.m3u8
+#EXTINF:0 tvg-rec="3",ТВ-3 HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/5033/index.m3u8
+#EXTINF:0 tvg-rec="7",ТВ-3
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/508/index.m3u8
+#EXTINF:0 tvg-rec="0",ТВ-3 +2
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6017/index.m3u8
+#EXTINF:0 tvg-rec="0",ТВ-3 +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6031/index.m3u8
+#EXTINF:0 tvg-rec="0",ТВ-3 +7
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6045/index.m3u8
+#EXTINF:0 tvg-rec="3",Пятница! HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/5031/index.m3u8
+#EXTINF:0 tvg-rec="7",Пятница!
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/503/index.m3u8
+#EXTINF:0 tvg-rec="0",Пятница! +2
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6018/index.m3u8
+#EXTINF:0 tvg-rec="0",Пятница! +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6032/index.m3u8
+#EXTINF:0 tvg-rec="0",Пятница! +7
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6046/index.m3u8
+#EXTINF:0 tvg-rec="3",RTVi
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2086/index.m3u8
+#EXTINF:0 tvg-rec="7",Суббота!
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/826/index.m3u8
+#EXTINF:0 tvg-rec="7",Домашний
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/514/index.m3u8
+#EXTINF:0 tvg-rec="0",Домашний +2
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6016/index.m3u8
+#EXTINF:0 tvg-rec="0",Домашний +4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6030/index.m3u8
+#EXTINF:0 tvg-rec="0",Домашний +7
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/6044/index.m3u8
+#EXTINF:0 tvg-rec="3",Настоящее время
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/986/index.m3u8
+#EXTINF:0 tvg-rec="7",Ностальгия
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/102/index.m3u8
+#EXTINF:0 tvg-rec="7",Ю ТВ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/534/index.m3u8
+#EXTINF:0 tvg-rec="7",ТНТ4
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/104/index.m3u8
+#EXTINF:0 tvg-rec="7",КВН ТВ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/546/index.m3u8
+#EXTINF:0 tvg-rec="7",Сарафан
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/748/index.m3u8
+#EXTINF:0 tvg-rec="0",Московское образование HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/16043/index.m3u8
+#EXTINF:0 tvg-rec="3",Точка ТВ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2053/index.m3u8
+#EXTINF:0 tvg-rec="3",360 HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2065/index.m3u8
+#EXTINF:0 tvg-rec="7",360
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/825/index.m3u8
+#EXTINF:0 tvg-rec="3",СПАС
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/983/index.m3u8
+#EXTINF:0 tvg-rec="7",Союз
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2016/index.m3u8
+#EXTINF:0 tvg-rec="7",Здоровое ТВ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2022/index.m3u8
+#EXTINF:0 tvg-rec="7",Психология
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2025/index.m3u8
+#EXTINF:0 tvg-rec="7",Успех
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2041/index.m3u8
+#EXTINF:0 tvg-rec="7",Кто есть кто
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2042/index.m3u8
+#EXTINF:0 tvg-rec="3",Открытый мир
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2078/index.m3u8
+#EXTINF:0 tvg-rec="3",Загородный
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2099/index.m3u8
+#EXTINF:0 tvg-rec="3",Надежда
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2116/index.m3u8
+#EXTINF:0 tvg-rec="3",БСТ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2108/index.m3u8
+#EXTINF:0 tvg-rec="3",Красная линия
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2147/index.m3u8
+#EXTINF:0 tvg-rec="3",ЛДПР ТВ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2110/index.m3u8
+#EXTINF:0 tvg-rec="3",Хузур ТВ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2150/index.m3u8
+#EXTINF:0 tvg-rec="7",Дождь
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2030/index.m3u8
+#EXTINF:0 tvg-rec="3",GNC HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/955/index.m3u8
+#EXTINF:0 tvg-rec="3",Вместе-РФ
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2073/index.m3u8
+#EXTINF:0 tvg-rec="7",Россия К
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/505/index.m3u8
+#EXTINF:0 tvg-rec="3",РЕН ТВ HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9002/index.m3u8
+#EXTINF:0 tvg-rec="3",Gametoon HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/5049/index.m3u8
+#EXTINF:0 tvg-rec="3",НТВ HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9028/index.m3u8
+#EXTINF:0 tvg-rec="3",Ратник HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/2119/index.m3u8
+#EXTINF:0 tvg-rec="3",RT Documentary HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9031/index.m3u8
+#EXTINF:0 tvg-rec="3",360 HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9036/index.m3u8
+#EXTINF:0 tvg-rec="3",ТВЦ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9095/index.m3u8
+#EXTINF:0 tvg-rec="3",Пятый канал orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9096/index.m3u8
+#EXTINF:0 tvg-rec="3",Звезда orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9098/index.m3u8
+#EXTINF:0 tvg-rec="0",Звезда HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15115/index.m3u8
+#EXTINF:0 tvg-rec="3",СТС Love orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9099/index.m3u8
+#EXTINF:0 tvg-rec="3",ОТР orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9100/index.m3u8
+#EXTINF:0 tvg-rec="3",Че! orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9101/index.m3u8
+#EXTINF:0 tvg-rec="3",RTVi HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9102/index.m3u8
+#EXTINF:0 tvg-rec="3",Суббота! orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9103/index.m3u8
+#EXTINF:0 tvg-rec="0",Суббота! HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15118/index.m3u8
+#EXTINF:0 tvg-rec="3",Домашний orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9104/index.m3u8
+#EXTINF:0 tvg-rec="0",Домашний HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15116/index.m3u8
+#EXTINF:0 tvg-rec="3",Ностальгия orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9106/index.m3u8
+#EXTINF:0 tvg-rec="3",Ю ТВ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9107/index.m3u8
+#EXTINF:0 tvg-rec="3",КВН ТВ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9108/index.m3u8
+#EXTINF:0 tvg-rec="3",Сарафан orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9109/index.m3u8
+#EXTINF:0 tvg-rec="3",Точка ТВ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9110/index.m3u8
+#EXTINF:0 tvg-rec="3",СПАС orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9111/index.m3u8
+#EXTINF:0 tvg-rec="3",Союз orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9112/index.m3u8
+#EXTINF:0 tvg-rec="3",Здоровое ТВ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9113/index.m3u8
+#EXTINF:0 tvg-rec="3",Психология orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9114/index.m3u8
+#EXTINF:0 tvg-rec="3",Успех orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9115/index.m3u8
+#EXTINF:0 tvg-rec="3",Кто есть кто orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9116/index.m3u8
+#EXTINF:0 tvg-rec="3",Открытый мир orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9117/index.m3u8
+#EXTINF:0 tvg-rec="3",Красная линия orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9119/index.m3u8
+#EXTINF:0 tvg-rec="3",ЛДПР ТВ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9120/index.m3u8
+#EXTINF:0 tvg-rec="3",Хузур ТВ HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9121/index.m3u8
+#EXTINF:0 tvg-rec="3",Вместе-РФ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9124/index.m3u8
+#EXTINF:0 tvg-rec="3",Первый канал orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9201/index.m3u8
+#EXTINF:0 tvg-rec="3",Россия 1 orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9202/index.m3u8
+#EXTINF:0 tvg-rec="0",Россия 1 HD 50
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15133/index.m3u8
+#EXTINF:0 tvg-rec="3",НТВ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9203/index.m3u8
+#EXTINF:0 tvg-rec="3",ТНТ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9204/index.m3u8
+#EXTINF:0 tvg-rec="3",РЕН ТВ orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9205/index.m3u8
+#EXTINF:0 tvg-rec="3",ТВ-3 orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9206/index.m3u8
+#EXTINF:0 tvg-rec="3",Пятница! orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9207/index.m3u8
+#EXTINF:0 tvg-rec="3",ТНТ4 orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9208/index.m3u8
+#EXTINF:0 tvg-rec="3",360 orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9209/index.m3u8
+#EXTINF:0 tvg-rec="3",Мир orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9211/index.m3u8
+#EXTINF:0 tvg-rec="3",Загородный orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/9212/index.m3u8
+#EXTINF:0 tvg-rec="0",ТНТ HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/7251/index.m3u8
+#EXTINF:0 tvg-rec="0",Россия 1 HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/7252/index.m3u8
+#EXTINF:0 tvg-rec="0",Первый канал HD orig
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/7253/index.m3u8
+#EXTINF:0 tvg-rec="7",Звезда Плюс
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/10059/index.m3u8
+#EXTINF:0 tvg-rec="0",RT Documentary HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/14157/index.m3u8
+#EXTINF:0 tvg-rec="0",MS Crime HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15136/index.m3u8
+#EXTINF:0 tvg-rec="0",ТВЦ International
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15229/index.m3u8
+#EXTINF:0 tvg-rec="0",ТНТ International HD
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15230/index.m3u8
+#EXTINF:0 tvg-rec="0",Россия 1 +1 (Приволжье)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15284/index.m3u8
+#EXTINF:0 tvg-rec="0",Первый канал +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15287/index.m3u8
+#EXTINF:0 tvg-rec="0",Россия 1 +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15288/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15290/index.m3u8
+#EXTINF:0 tvg-rec="0",Пятый канал +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15291/index.m3u8
+#EXTINF:0 tvg-rec="0",СТС +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15293/index.m3u8
+#EXTINF:0 tvg-rec="0",Домашний +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15294/index.m3u8
+#EXTINF:0 tvg-rec="0",ТВ-3 +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15295/index.m3u8
+#EXTINF:0 tvg-rec="0",Пятница! +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15296/index.m3u8
+#EXTINF:0 tvg-rec="0",Звезда +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15297/index.m3u8
+#EXTINF:0 tvg-rec="0",ТНТ +4 (Алтай)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15298/index.m3u8
+#EXTINF:0 tvg-rec="0",Первый канал +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15301/index.m3u8
+#EXTINF:0 tvg-rec="0",Россия 1 +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15302/index.m3u8
+#EXTINF:0 tvg-rec="0",СТС +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15303/index.m3u8
+#EXTINF:0 tvg-rec="0",ТНТ +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15304/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15305/index.m3u8
+#EXTINF:0 tvg-rec="0",Звезда +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15306/index.m3u8
+#EXTINF:0 tvg-rec="0",Пятница! +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15308/index.m3u8
+#EXTINF:0 tvg-rec="0",РЕН ТВ +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15309/index.m3u8
+#EXTINF:0 tvg-rec="0",Россия 1 +0 (Липецк)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15313/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ +0 (Липецк)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15315/index.m3u8
+#EXTINF:0 tvg-rec="0",Пятый канал +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15316/index.m3u8
+#EXTINF:0 tvg-rec="0",Домашний +2 (Уфа)
+#EXTGRP:Общие
+http://a7fbd3b9.rostelekom.xyz/iptv/53BLKZ73LY7K5Z92PPB8FN3S/15317/index.m3u8
+#EXTINF:0 tvg-rec="0",Пятый
